@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Next.js
+.next/
+out/
+dist/
+
+# Env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Editor / OS
+.vscode/
+.DS_Store
